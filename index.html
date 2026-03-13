@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Web Development Workshop</h1>
+    <p>Learn modern web development using HTML, CSS and JavaScript.</p>
+</header>
+
+<div class="container">
+
+<h2>Event Information</h2>
+<p>Date: 20 April 2026</p>
+<p>Venue: ABC Engineering College</p>
+<p>Mode: Online / Offline</p>
+
+<h2>Registration Form</h2>
+
+<form id="regForm">
+
+<label>Name</label>
+<input type="text" id="name" required>
+
+<label>Email</label>
+<input type="email" id="email" required>
+
+<label>Phone Number</label>
+<input type="text" id="phone" required>
+
+<label>Date of Birth</label>
+<input type="date" id="dob">
+
+<label>Gender</label>
+<select id="gender">
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<label>Select Event</label>
+<select id="event">
+<option>Web Development Workshop</option>
+<option>AI Seminar</option>
+<option>Cyber Security Talk</option>
+</select>
+
+<label>Mode</label>
+<input type="radio" name="mode" value="Online"> Online
+<input type="radio" name="mode" value="Offline"> Offline
+
+<br><br>
+
+<input type="checkbox" id="agree"> I agree to the terms and conditions
+
+<br><br>
+
+<button type="button" onclick="register()">Submit</button>
+
+</form>
+
+<h2>Registered Participants</h2>
+
+<table id="table">
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Event</th>
+<th>Mode</th>
+</tr>
+
+<tr>
+<td>XYZ</td>
+<td>xyz@gmail.com</td>
+<td>9876543210</td>
+<td>Web Development Workshop</td>
+<td>Offline</td>
+</tr>
+
+</table>
+
+</div>
+
+<footer>
+<p>Contact Email: events@abccollege.edu</p>
+<p>Help Desk: +91 94444 12345</p>
+<p>Support Timings: 9:00 AM – 4:30 PM</p>
+<p>© 2026 Department of Computer Science</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
